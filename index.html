@@ -11,6 +11,9 @@
   </style>
 </head>
 <body>
-  <embed src="resume-zzh.pdf" type="application/pdf">
+  <embed id="resume" type="application/pdf">
+  <script>
+    document.getElementById('resume').src = 'resume-zzh.pdf?v=' + Date.now();
+  </script>
 </body>
 </html>
